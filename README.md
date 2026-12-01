@@ -1,1 +1,24 @@
-# Covert-Security-Testing
+# 🔐 Covert Security Testing
+
+### 1. Keyword
+
+- Covert Security Testing
+
+### 2. Definition
+
+- **Covert Security Testing:** การทดสอบความปลอดภัยของระบบโดยดำเนินการอย่างลับ ๆ โดยไม่แจ้งให้ผู้ดูแลระบบหรือพนักงานที่เกี่ยวข้องทราบล่วงหน้า เพื่อประเมินความสามารถในการตรวจจับและตอบสนองต่อภัยคุกคาม รวมถึงค้นหาช่องโหว่ของระบบในสภาพแวดล้อมที่ใกล้เคียงกับการโจมตีจริง
+
+### 3. ตัวอย่าง
+
+### Unauthorized Access Simulation
+
+บริษัทว่าจ้างผู้เชี่ยวชาญด้านความปลอดภัยให้ทำการทดสอบระบบเครือข่ายภายในองค์กรโดยไม่แจ้งให้ทีม IT ทราบล่วงหน้า ผู้ทดสอบจำลองสถานการณ์เป็นผู้ไม่หวังดี โดยพยายามเข้าถึงระบบผ่านช่องโหว่ที่ได้รับอนุญาตให้ทดสอบ หากทีมรักษาความปลอดภัยสามารถตรวจพบและแจ้งเตือนเหตุการณ์ได้ แสดงให้เห็นถึงประสิทธิภาพในการเฝ้าระวังและตอบสนองต่อภัยคุกคามขององค์กร
+
+---
+
+### References
+
+## 📚 แหล่งอ้างอิง (References)
+
+- **NIST** – [Technical Guide to Information Security Testing and Assessment (SP 800-115)](https://csrc.nist.gov/pubs/sp/800/115/final)
+- **NIST** – [Information Security Continuous Monitoring (SP 800-137)](https://csrc.nist.gov/pubs/sp/800/137/final)
