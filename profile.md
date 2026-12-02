@@ -1,4 +1,4 @@
-# Wutthinan Poompraman
+# Theeradech Hewchaiyaphum
 
 ![Profile picture of Wutthinan](img/zack.jpg)
 
